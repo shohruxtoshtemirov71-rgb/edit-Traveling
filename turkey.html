@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/turkey.css">
+    <title>Turkey</title>
+</head>
+
+<body>
+    <div class="header">
+        <a href="index.html"><img src="./img/Area.svg" alt=""></a>
+        <ul>
+            <li class="li1" tabindex="0"><a href="index.html">Home</a></li>
+            <li class="li2" tabindex="0"><a href="paris.html">Paris</a></li>
+            <li class="active"><a href="turkey.html">Turkey</a></li>
+            <li class="li3" tabindex="0"><a href="usa.html">Usa</a></li>
+        </ul>
+        <img id="menuBtn" class="menu" src="img/menu hamburger.svg" alt="">
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li class="active"><a href="#">Turkey</a></li>
+            <li><a href="usa.html">Usa</a></li>
+            <li><a href="login.html">Log in</a></li>
+        </ul>
+    </div>
+    <section class="hero">
+        <h1>Discover <span>Turkey</span></h1>
+        <p>History, culture and unforgettable journeys</p>
+        <button id="exploreBtn">Explore Now</button>
+    </section>
+
+    <section class="cities">
+        <a href="#istanbul_link">
+            <div class="city-card">
+                <h3>Istanbul</h3>
+                <p>Where Europe meets Asia</p>
+            </div>
+        </a>
+        <a href="#cappadocia_link">
+            <div class="city-card">
+                <h3>Cappadocia</h3>
+                <p>Hot air balloons & fairy chimneys</p>
+            </div>
+        </a>
+        <a href="#antalya_link">
+            <div class="city-card">
+                <h3>Antalya</h3>
+                <p>Sea, sun and history</p>
+            </div>
+        </a>
+    </section>
+    <div class="istanbul" id="istanbul_link">
+        <div class="right">
+            <img src="img/mersin-istanbul.jpg" alt="">
+        </div>
+        <div class="left">
+            <h4>Istambul</h4>
+            <p>Istanbul is a unique city that connects two continents, Europe and Asia, both geographically and
+                culturally. It has been the capital of great empires such as the Byzantine and Ottoman Empires, leaving
+                behind a rich historical heritage. Visitors can explore famous landmarks like Hagia Sophia, Blue Mosque,
+                and Topkapi Palace. The Bosphorus Strait offers stunning views and separates the two continents.
+                Istanbul is also known for its lively bazaars, delicious Turkish cuisine, and vibrant daily life. The
+                city perfectly blends ancient traditions with modern lifestyle, making it unforgettable.</p>
+        </div>
+    </div>
+    <div class="cappadocia" id="cappadocia_link">
+        <div class="left">
+            <h4>Cappadocia</h4>
+            <p>Cappadocia is one of the most magical regions in Turkey, famous for its unique natural formations called
+                fairy chimneys. The area was shaped by volcanic eruptions and centuries of erosion, creating a surreal
+                landscape. One of the most popular activities is taking a hot air balloon ride at sunrise, offering
+                breathtaking views of valleys and rock formations. Cappadocia also has ancient cave churches,
+                underground cities, and historic villages. The peaceful atmosphere, combined with natural beauty and
+                history, makes Cappadocia a dream destination for travelers seeking adventure and wonder.</p>
+        </div>
+        <div class="right">
+            <img src="img/cappadocia.jpg" alt="">
+        </div>
+    </div>
+    <div class="antalya" id="antalya_link">
+        <div class="right">
+            <img src="img/antalya-province.jpg" alt="">
+        </div>
+        <div class="left">
+            <h4>Antalya</h4>
+            <p>Antalya is a beautiful coastal city located on the Mediterranean Sea and is known as the heart of Turkish
+                tourism. It offers crystal-clear beaches, warm sunshine, and luxury resorts. Beyond its beaches, Antalya
+                has a rich historical background with ancient cities like Perge, Aspendos, and Termessos nearby. The old
+                town, Kaleiçi, features narrow streets, Ottoman houses, and historic landmarks. Visitors can enjoy
+                nature, history, and modern entertainment in one place. With its perfect climate and diverse
+                attractions, Antalya is ideal for both relaxation and exploration.</p>
+        </div>
+    </div>
+    <div class="explore-modal" id="exploreModal">
+        <div class="explore-box">
+            <span class="close-explore" id="closeExplore">&times;</span>
+            <h2>Choose your destination</h2>
+
+            <div class="explore-links">
+                <a href="#istanbul_link">Istanbul</a>
+                <a href="#cappadocia_link">Cappadocia</a>
+                <a href="#antalya_link">Antalya</a>
+            </div>
+        </div>
+    </div>
+    <script src="js/menu.js"></script>
+    <script src="js/explore.js"></script>
+</body>
+
+</html>

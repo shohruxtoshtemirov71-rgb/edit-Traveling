@@ -1,0 +1,881 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+
+* {
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    transition: all 0.2s ease;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    background-color: rgb(0, 0, 0);
+    background-image: url(../img/ISTANBUL_16x9.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+img {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.header {
+    padding: 0 100px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    width: 100%;
+
+    img {
+        width: 77px;
+        height: 30px;
+        transition: all 0.4s ease;
+
+        &:hover {
+            transform: scale(1.2);
+            transition: all 0.4s ease;
+        }
+    }
+
+    .menu {
+        width: 40px;
+        height: 40px;
+        display: none;
+    }
+
+    ul {
+        font-family: "Orbitron", sans-serif;
+        max-width: 400px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        list-style: none;
+
+        li {
+            cursor: pointer;
+            letter-spacing: 2px;
+            transition: all 0.4s ease;
+            color: white;
+            text-transform: uppercase;
+            font-size: 18px;
+            font-weight: 600;
+            text-shadow: 0 0 5px black;
+
+            a {
+                transition: all 0.4s ease;
+                cursor: pointer;
+                color: white;
+                text-decoration: none;
+
+
+
+                &:hover {
+                    transition: all 0.4s ease;
+                    color: rgb(120, 78, 0);
+                    text-shadow: 0 0 5px rgb(241, 195, 111),
+                        0 0 10px rgb(241, 195, 111),
+                        0 0 15px rgb(241, 195, 111),
+                        0 0 20px rgb(241, 195, 111);
+                }
+            }
+
+            &:hover {
+                transition: all 0.4s ease;
+                color: rgb(120, 78, 0);
+                text-shadow: 0 0 5px rgb(241, 195, 111),
+                    0 0 10px rgb(241, 195, 111),
+                    0 0 15px rgb(241, 195, 111),
+                    0 0 20px rgb(241, 195, 111);
+                opacity: 1;
+            }
+        }
+    }
+}
+
+.header ul li.active a {
+    color: rgb(241, 195, 111);
+    text-shadow: 0 0 10px rgb(0, 0, 0);
+
+}
+
+.hero {
+    margin: 120px auto;
+    max-width: 700px;
+    text-align: center;
+    color: white;
+
+    h1 {
+        font-size: 64px;
+        text-shadow: 0 0 15px black;
+
+        span {
+            color: rgb(241, 195, 111);
+        }
+    }
+
+    p {
+        font-family: "Delius", cursive;
+        font-size: 22px;
+        margin: 20px 0 40px;
+    }
+
+    button {
+        font-family: "Orbitron", sans-serif;
+        font-size: 20px;
+        padding: 18px 40px;
+        border-radius: 30px;
+        border: 3px solid rgb(241, 195, 111);
+        background: transparent;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s ease;
+
+        &:hover {
+            background: rgb(241, 195, 111);
+            color: black;
+            box-shadow: 0 0 15px rgb(241, 195, 111);
+        }
+    }
+}
+
+.cities {
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    max-width: 1110px;
+
+    a {
+        text-decoration: none;
+
+        .city-card {
+            transition: all 0.2s ease;
+            width: 300px;
+            padding: 30px;
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.199);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            transition: 0.3s ease;
+
+            h3 {
+                font-size: 28px;
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-family: "Delius", cursive;
+            }
+
+            &:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 0 20px 4px rgba(241, 196, 111, 0.888);
+            }
+        }
+    }
+}
+
+.istanbul {
+    transition: all 0.2s ease;
+    padding-right: 40px;
+    display: flex;
+    align-items: center;
+    margin: 100px auto;
+    max-width: 1440px;
+    width: 100%;
+    background-color: #00000030;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border: 3px solid rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+
+    .right {
+        height: 480px;
+
+        img {
+            border-top-left-radius: 17px;
+            border-bottom-left-radius: 17px;
+            max-width: 800px;
+            height: 480px;
+        }
+    }
+
+    .left {
+        font-family: "Delius", cursive;
+        max-width: 500px;
+        color: white;
+        margin-left: 70px;
+
+        h4 {
+            font-size: 46px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    }
+}
+
+.cappadocia {
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    margin: auto;
+    max-width: 1440px;
+    width: 100%;
+    background-color: #00000030;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: 3px solid rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+
+    .right {
+        height: 480px;
+
+        img {
+            border-top-right-radius: 17px;
+            border-bottom-right-radius: 17px;
+            max-width: 800px;
+            height: 480px;
+            margin-left: 70px;
+        }
+    }
+
+    .left {
+        font-family: "Delius", cursive;
+        max-width: 500px;
+        color: white;
+        margin-left: 70px;
+
+        h4 {
+            font-size: 46px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    }
+}
+
+.antalya {
+    transition: all 0.2s ease;
+    padding-right: 40px;
+    display: flex;
+    align-items: center;
+    margin: 100px auto;
+    max-width: 1440px;
+    width: 100%;
+    background-color: #00000030;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border: 3px solid rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+
+    .right {
+        height: 480px;
+
+        img {
+            border-top-left-radius: 17px;
+            border-bottom-left-radius: 17px;
+            max-width: 800px;
+            height: 480px;
+        }
+    }
+
+    .left {
+        font-family: "Delius", cursive;
+        max-width: 500px;
+        color: white;
+        margin-left: 70px;
+
+        h4 {
+            font-size: 46px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    }
+}
+
+.istanbul,
+.cappadocia,
+.antalya {
+    scroll-margin-top: 210px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.mobile-menu {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.88);
+    backdrop-filter: blur(14px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(-100%);
+    transition: 0.5s ease;
+    z-index: 999;
+
+    ul {
+        list-style: none;
+        text-align: center;
+
+        li {
+            margin: 22px 0;
+            font-size: 30px;
+            letter-spacing: 3px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: none;
+
+            a {
+                color: white;
+                text-decoration: none;
+            }
+
+            &.active a {
+                color: rgb(241, 195, 111);
+                text-shadow: 0 0 10px rgb(241, 195, 111);
+            }
+        }
+    }
+
+    &.active {
+        transform: translateY(0);
+
+        li {
+            animation: menuFade 0.5s forwards;
+        }
+
+        li:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        li:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        li:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        li:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        li:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+    }
+}
+
+.menu {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 1001;
+    transition: 0.3s ease;
+}
+
+.menu.active {
+    content: url("../img/menu hamburger.svg");
+}
+
+.explore-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s ease;
+    z-index: 1000;
+
+    &.active {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+.explore-box {
+    position: relative;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid rgb(241, 195, 111);
+    border-radius: 30px;
+    padding: 40px 30px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    animation: explorePop 0.4s ease;
+
+    h2 {
+        color: white;
+        margin-bottom: 30px;
+        font-size: 28px;
+        text-shadow: 0 0 10px black;
+    }
+}
+
+.explore-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    a {
+        padding: 14px;
+        border-radius: 20px;
+        font-size: 18px;
+        text-decoration: none;
+        color: black;
+        background: rgb(241, 195, 111);
+        font-weight: 600;
+        transition: 0.3s ease;
+
+        &:hover {
+            background: black;
+            color: rgb(241, 195, 111);
+            box-shadow: 0 0 15px rgb(241, 195, 111);
+            transform: scale(1.05);
+        }
+    }
+}
+
+.close-explore {
+    position: absolute;
+    top: 14px;
+    right: 22px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+        color: rgb(241, 195, 111);
+        transform: rotate(90deg);
+    }
+}
+
+
+
+@media (max-width: 1475px) {
+
+    .istanbul,
+    .cappadocia,
+    .antalya {
+        transform: scale(0.9);
+    }
+}
+
+@media (max-width: 1350px) {
+    .cities {
+        a {
+            .city-card {
+                width: 270px;
+
+                h3 {
+                    font-size: 24px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    .istanbul,
+    .cappadocia,
+    .antalya {
+        .right {
+            height: 380px;
+
+            img {
+                height: 380px;
+            }
+        }
+
+        .left {
+            h4 {
+                font-size: 32px;
+            }
+
+            p {
+                font-size: 17px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1310px) {
+    .header {
+        padding: 0 60px;
+    }
+
+    .cities {
+        padding: 0 55px;
+    }
+
+    .istanbul,
+    .antalya {
+        padding: 30px 20px;
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 40px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+
+            img {
+                border-radius: 20px;
+                max-width: 900px;
+                height: 380px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            text-align: center;
+        }
+    }
+
+    .cappadocia {
+        padding: 30px 20px;
+        flex-direction: column-reverse;
+        border-radius: 20px;
+        gap: 40px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+
+            img {
+                margin: 0;
+                border-radius: 20px;
+                max-width: 900px;
+                height: 380px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: 970px) {
+    .hero {
+        h1 {
+            font-size: 58px;
+        }
+
+        p {
+            font-size: 22px;
+        }
+
+        button {
+            font-size: 18px;
+        }
+    }
+
+    .cities {
+        gap: 50px;
+        flex-direction: column;
+
+        a {
+            .city-card {
+                width: 500px;
+
+                h3 {
+                    font-size: 32px;
+                }
+
+                p {
+                    font-size: 22px;
+                }
+            }
+        }
+    }
+
+    .istanbul,
+    .cappadocia,
+    .antalya {
+        scroll-margin-top: 110px;
+    }
+}
+
+@media (max-width: 950px) {
+
+    .hero {
+        h1 {
+            font-size: 56px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            font-size: 16px;
+        }
+    }
+
+    .istanbul,
+    .antalya {
+        padding: 30px 20px;
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 40px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+
+            img {
+                border-radius: 20px;
+                max-width: 700px;
+                height: 350px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: 770px) {
+
+    .cities {
+        a {
+            .city-card {
+                width: 400px;
+
+                h3 {
+                    font-size: 26px;
+                }
+
+                p {
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+
+    .istanbul,
+    .antalya {
+        padding: 30px 20px;
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 0px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+            height: 320px;
+
+            img {
+                border-radius: 20px;
+                max-width: 500px;
+                height: 280px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            text-align: center;
+        }
+    }
+
+    .cappadocia {
+        padding: 30px 20px;
+        flex-direction: column-reverse;
+        border-radius: 20px;
+        gap: 0px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+            height: 320px;
+
+            img {
+                margin: 0;
+                border-radius: 20px;
+                max-width: 500px;
+                height: 280px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: 740px) {
+    .header {
+        ul {
+            display: none;
+        }
+
+        .menu {
+            display: block;
+            cursor: pointer;
+        }
+    }
+}
+
+@media (max-width: 670px) {
+    .hero {
+        h1 {
+            font-size: 48px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        button {
+            font-size: 14px;
+        }
+    }
+
+    .cities {
+        transform: scale(0.9);
+    }
+}
+
+@media (max-width: 560px) {
+    body {
+        background-position: -600px 0;
+    }
+
+    .header {
+        margin: 60px auto;
+        padding: 0 40px;
+    }
+
+    .hero {
+        margin: 60px auto;
+
+        h1 {
+            font-size: 32px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+
+        button {
+            font-size: 12px;
+        }
+    }
+
+    .cities {
+        transform: scale(0.8);
+    }
+
+    .istanbul,
+    .antalya {
+        padding: 30px 20px;
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 0px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+            height: 200px;
+
+            img {
+                border-radius: 20px;
+                max-width: 300px;
+                height: 150px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            max-width: 400px;
+            text-align: center;
+        }
+    }
+
+    .cappadocia {
+        padding: 30px 20px;
+        flex-direction: column-reverse;
+        border-radius: 20px;
+        gap: 0px;
+        backdrop-filter: blur(4px);
+
+        .right {
+            padding: 15px 15px;
+            height: 260px;
+
+            img {
+                margin: 0;
+                border-radius: 20px;
+                max-width: 300px;
+                height: 180px;
+            }
+        }
+
+        .left {
+            margin: 0;
+            text-align: center;
+        }
+    }
+}
+
+@keyframes menuFade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes explorePop {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
